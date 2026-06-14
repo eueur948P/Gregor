@@ -5,6 +5,42 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>mObywatel</title>
     <script src="scripts/check.js" defer></script>
+    <style>
+    body {
+        margin: 0;
+        padding: 20px;
+        display: flex;
+        justify-content: center;
+        font-family: Arial;
+        background: #f5f5f5;
+        background-color: black;
+        color: white;
+        text-shadow: 
+              0 0 5px #fff, 
+              0 0 10px #fff, 
+              /* 0 0 20px #ffffff,  */
+              /* 0 0 30px #ffffff,  */
+              0 0 40px rgb(255, 255, 255);
+    }
+
+    .container {
+        width: 100%;
+        max-width: 500px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+    #imagePreview
+    {
+        width: 10em;
+    }
+    </style>
 </head>
 <body>
 
@@ -155,7 +191,7 @@
             </div>
             
             <div class="divider"></div>
-
+            <hr>
             <div class="form-group">
                 <label for="fileInput">Zdjęcie:</label>
                 <div class="file-upload-wrapper">
@@ -171,8 +207,8 @@
                 </div>
             </div>
             <div id="statusMessage"></div> 
-            
-            <button type="submit" id="generateButton">/// GENERUJ ///</button>
+            <hr>
+            <button type="submit" id="generateButton">G E N E R U J</button>
             
         </form>
     </div>
